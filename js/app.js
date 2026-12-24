@@ -60,6 +60,46 @@
     });
   }
 
+  /* ---------- Smooth Editorial Headline Rotator ---------- */
+  const headlineSlot = document.getElementById("headlineSlot");
+  if (headlineSlot && !reducedMotion) {
+    const phrases = [
+      '<em>custom</em> web apps',
+      '<em>responsive</em> websites',
+      '<em>Shopify</em> storefronts',
+      '<em>WordPress</em> platforms',
+      '<em>e-commerce</em> systems',
+      '<em>scalable</em> backend APIs',
+      '<em>smart</em> automation'
+    ];
+    let pIndex = 0;
+    let paused = false;
+
+    headlineSlot.addEventListener("mouseenter", () => { paused = true; });
+    headlineSlot.addEventListener("mouseleave", () => { paused = false; });
+
+    setInterval(() => {
+      if (paused || document.hidden) return;
+      const currentEl = headlineSlot.querySelector(".headline-phrase.is-current");
+      pIndex = (pIndex + 1) % phrases.length;
+
+      const nextEl = document.createElement("span");
+      nextEl.className = "headline-phrase";
+      nextEl.innerHTML = phrases[pIndex];
+      headlineSlot.appendChild(nextEl);
+
+      // Force layout before triggering GPU-composited transition
+      void nextEl.offsetWidth;
+
+      if (currentEl) {
+        currentEl.classList.remove("is-current");
+        currentEl.classList.add("is-exit");
+        setTimeout(() => currentEl.remove(), 780);
+      }
+      nextEl.classList.add("is-current");
+    }, 2700);
+  }
+
   /* ---------- Subtle Editorial Scroll Reveals ---------- */
   const revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && !reducedMotion) {
