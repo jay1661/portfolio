@@ -3,699 +3,532 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Jay Mistry — Web, Application, CRM & AI Automation Developer specializing in WordPress, WooCommerce, Shopify Liquid, Zoho CRM, GoHighLevel, Monday.com, Pabbly, Make, and Zapier." />
-  <title>Jay Mistry — Web, Application, CRM &amp; AI Automation Developer</title>
+  <meta name="description" content="Jay Mistry — Full-Stack Web & Software Developer building custom web applications, high-performance websites, e-commerce platforms, and backend automation systems." />
+  <title>Jay Mistry — Full-Stack Web &amp; Software Developer</title>
   <link rel="icon" href="imgs/favicon copy.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Scroll Progress Bar -->
-  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="read-progress" id="readProgress"></div>
 
-  <!-- Custom Cursor -->
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
-
-  <!-- Navigation -->
-  <nav class="navbar" id="navbar" aria-label="Primary navigation">
-    <a href="#home" class="brand">
-      <span class="brand-dot"></span>
-      <span>Jay Mistry</span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#capabilities">Services</a></li>
-      <li><a href="#automation">Automation</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#journey">Journey</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a href="resume/Jay_Mistry_Resume.pdf" target="_blank" rel="noopener" class="nav-cta">Resume PDF</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span>
-    </button>
-  </nav>
-
-  <!-- Mobile Drawer -->
-  <div class="mobile-nav" id="mobileNav">
-    <a href="#capabilities">Services &amp; Stack</a>
-    <a href="#automation">CRM Automation Flow</a>
-    <a href="#projects">Featured Projects</a>
-    <a href="#journey">Experience &amp; Education</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#contact">Contact</a>
-    <a href="resume/Jay_Mistry_Resume.pdf" target="_blank" rel="noopener">Download Resume PDF</a>
-  </div>
-
-  <!-- HERO -->
-  <header class="hero" id="home">
-    <canvas id="hero-canvas" aria-hidden="true"></canvas>
-    <div class="hero-orb orb-1" aria-hidden="true"></div>
-    <div class="hero-orb orb-2" aria-hidden="true"></div>
-
-    <div class="container hero-grid">
-      <div>
-        <div class="status-pill" data-reveal="up">
-          <span class="status-dot"></span>
-          <span>Available for Full-Time Roles &amp; Client Projects</span>
-        </div>
-
-        <h1 class="hero-title" data-reveal="up" data-delay="80">
-          Hi, I'm <span class="gradient-text">Jay Mistry.</span><br />
-          I build<br />
-          <span class="hero-dynamic"><span class="rotator" id="roleRotator">Websites</span></span>
-        </h1>
-
-        <p class="hero-desc" data-reveal="up" data-delay="150">
-          Web, Application, CRM &amp; AI Automation Developer based in Vadodara, India. I craft high-performing
-          <strong>WordPress</strong>, <strong>WooCommerce</strong> &amp; <strong>Shopify Liquid</strong> experiences
-          and connect them seamlessly to <strong>Zoho CRM</strong>, <strong>GoHighLevel</strong>,
-          <strong>Monday.com</strong>, <strong>Make</strong>, <strong>Zapier</strong>, and <strong>Pabbly</strong>.
-        </p>
-
-        <div class="hero-actions" data-reveal="up" data-delay="220">
-          <a href="#projects" class="btn btn-primary magnetic">
-            <span>Explore My Work</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-          </a>
-          <a href="resume/Jay_Mistry_Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost magnetic">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
-            <span>Download Resume</span>
-          </a>
-          <a href="#contact" class="btn btn-ghost magnetic">
-            <span>Let's Talk</span>
-          </a>
-        </div>
-
-        <div class="hero-socials" data-reveal="up" data-delay="290">
-          <a href="https://github.com/jay1661" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/jay-mistry-7ab14a242/" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-          </a>
-          <a href="https://www.instagram.com/mistryjay12/" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-          </a>
-          <a href="mailto:mistryjay1661@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-          </a>
-          <span class="hero-location">📍 Vadodara, Gujarat, India</span>
-        </div>
-      </div>
-
-      <div class="hero-visual" data-reveal="scale" data-delay="180">
-        <div class="float-badge b1"><span class="dot" style="background:#34d399"></span>Zoho CRM · GHL Sync</div>
-        <div class="float-badge b2"><span class="dot" style="background:#22d3ee"></span>Shopify Liquid</div>
-        <div class="float-badge b3"><span class="dot" style="background:#818cf8"></span>Make · Zapier · Pabbly</div>
-
-        <div class="portrait-frame" id="portraitCard">
-          <div class="portrait-inner">
-            <img src="imgs/profile.jpeg" alt="Mistry Jay Maheshkumar" />
-            <div class="portrait-overlay">
-              <div class="name">Mistry Jay Maheshkumar</div>
-              <div class="role">// MCA · Full-Stack &amp; Automation</div>
-            </div>
-          </div>
-        </div>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="logo">
+        <span>Jay Mistry</span>
+        <span class="logo-role">/ Developer</span>
+      </a>
+      <ul class="nav-list">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="header-actions">
+        <a href="resume/Jay_Mistry_Resume.pdf" target="_blank" rel="noopener" class="resume-link">Resume PDF &nearr;</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
       </div>
     </div>
-
-    <a href="#marquee" class="scroll-cue" aria-label="Scroll down">
-      <div class="scroll-mouse"><span></span></div>
-      <span>Scroll</span>
-    </a>
   </header>
 
-  <!-- TECH STACK MARQUEE -->
-  <div class="marquee-band" id="marquee" aria-label="Core technologies">
-    <div class="marquee-track">
-      <span class="marquee-item"><i></i>WordPress</span>
-      <span class="marquee-item"><i></i>Elementor</span>
-      <span class="marquee-item"><i></i>WooCommerce</span>
-      <span class="marquee-item"><i></i>Shopify (Liquid)</span>
-      <span class="marquee-item"><i></i>Zoho CRM</span>
-      <span class="marquee-item"><i></i>GoHighLevel (GHL)</span>
-      <span class="marquee-item"><i></i>Monday.com</span>
-      <span class="marquee-item"><i></i>Pabbly</span>
-      <span class="marquee-item"><i></i>Make</span>
-      <span class="marquee-item"><i></i>Zapier</span>
-      <span class="marquee-item"><i></i>REST APIs</span>
-      <span class="marquee-item"><i></i>PHP</span>
-      <span class="marquee-item"><i></i>MySQL</span>
-      <span class="marquee-item"><i></i>JavaScript</span>
-      <span class="marquee-item"><i></i>HTML5 &amp; CSS3</span>
-      <span class="marquee-item"><i></i>Bootstrap</span>
-      <span class="marquee-item"><i></i>Python</span>
-      <span class="marquee-item"><i></i>Mailchimp</span>
-      <span class="marquee-item"><i></i>SendX</span>
-      <span class="marquee-item"><i></i>Google Sheets</span>
-      <span class="marquee-item"><i></i>Git</span>
-      <!-- Duplicate for seamless loop -->
-      <span class="marquee-item"><i></i>WordPress</span>
-      <span class="marquee-item"><i></i>Elementor</span>
-      <span class="marquee-item"><i></i>WooCommerce</span>
-      <span class="marquee-item"><i></i>Shopify (Liquid)</span>
-      <span class="marquee-item"><i></i>Zoho CRM</span>
-      <span class="marquee-item"><i></i>GoHighLevel (GHL)</span>
-      <span class="marquee-item"><i></i>Monday.com</span>
-      <span class="marquee-item"><i></i>Pabbly</span>
-      <span class="marquee-item"><i></i>Make</span>
-      <span class="marquee-item"><i></i>Zapier</span>
-      <span class="marquee-item"><i></i>REST APIs</span>
-      <span class="marquee-item"><i></i>PHP</span>
-      <span class="marquee-item"><i></i>MySQL</span>
-      <span class="marquee-item"><i></i>JavaScript</span>
-      <span class="marquee-item"><i></i>HTML5 &amp; CSS3</span>
-      <span class="marquee-item"><i></i>Bootstrap</span>
-      <span class="marquee-item"><i></i>Python</span>
-      <span class="marquee-item"><i></i>Mailchimp</span>
-      <span class="marquee-item"><i></i>SendX</span>
-      <span class="marquee-item"><i></i>Google Sheets</span>
-      <span class="marquee-item"><i></i>Git</span>
-    </div>
-  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="#work">Selected Work</a>
+    <a href="#about">About</a>
+    <a href="#stack">Engineering Stack</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="resume/Jay_Mistry_Resume.pdf" target="_blank" rel="noopener">Resume PDF &nearr;</a>
+  </nav>
 
-  <!-- METRICS -->
-  <section class="block" style="padding-bottom: 36px;">
-    <div class="container">
-      <div class="metrics-grid">
-        <div class="spot-card metric-card" data-reveal="up" data-delay="0">
-          <div class="metric-value" data-count="2.5" data-decimals="1" data-suffix="+">2.5+</div>
-          <div class="metric-label">Years Full-Time Web &amp; CRM Development</div>
-        </div>
-        <div class="spot-card metric-card" data-reveal="up" data-delay="80">
-          <div class="metric-value" data-count="3" data-suffix="+">3+</div>
-          <div class="metric-label">Years Combined Experience (incl. Internship)</div>
-        </div>
-        <div class="spot-card metric-card" data-reveal="up" data-delay="160">
-          <div class="metric-value" data-count="20" data-suffix="+">20+</div>
-          <div class="metric-label">Web, CRM &amp; Automation Platforms Used</div>
-        </div>
-        <div class="spot-card metric-card" data-reveal="up" data-delay="240">
-          <div class="metric-value" data-count="5" data-suffix="">5</div>
-          <div class="metric-label">Technical &amp; Internship Certifications</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CAPABILITIES / SERVICES -->
-  <section class="block" id="capabilities">
-    <div class="container">
-      <div class="section-head" data-reveal="up">
-        <div class="eyebrow">What I Build</div>
-        <h2 class="section-title">Websites, E-Commerce &amp; Automation Systems that work together.</h2>
-        <p class="section-sub">From pixel-accurate Figma builds to custom pricing logic and zero-touch CRM pipelines — designed for real business operations.</p>
-      </div>
-
-      <div class="services-grid">
-        <article class="spot-card service-card" data-tilt data-reveal="up" data-delay="0">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg>
-          </div>
-          <h3>WordPress, WooCommerce &amp; Shopify</h3>
-          <p>Custom Shopify Liquid themes, high-converting WordPress/Elementor sites, WooCommerce stores, payment gateways, product filtering, and Figma-to-web builds tuned for speed and SEO.</p>
-          <div class="tag-row">
-            <span class="tag">Shopify Liquid</span>
-            <span class="tag">WordPress</span>
-            <span class="tag">WooCommerce</span>
-            <span class="tag">Elementor</span>
-          </div>
-        </article>
-
-        <article class="spot-card service-card" data-tilt data-reveal="up" data-delay="90">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-          </div>
-          <h3>CRM Integrations &amp; Lead Pipelines</h3>
-          <p>End-to-end CRM integrations connecting website and storefront forms to Zoho CRM, GoHighLevel (GHL), Monday.com, and Google Sheets with automated lead routing, field mapping, and phone formatting rules.</p>
-          <div class="tag-row">
-            <span class="tag">Zoho CRM</span>
-            <span class="tag">GoHighLevel</span>
-            <span class="tag">Monday.com</span>
-            <span class="tag">Google Sheets</span>
-          </div>
-        </article>
-
-        <article class="spot-card service-card" data-tilt data-reveal="up" data-delay="180">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-          </div>
-          <h3>AI &amp; Workflow Automation</h3>
-          <p>Eliminating repetitive manual work through AI-assisted automations, REST API syncing, webhooks, and multi-step workflows across Pabbly, Make, Zapier, Mailchimp, and SendX.</p>
-          <div class="tag-row">
-            <span class="tag">Make</span>
-            <span class="tag">Zapier</span>
-            <span class="tag">Pabbly</span>
-            <span class="tag">REST APIs</span>
-          </div>
-        </article>
-
-        <article class="spot-card service-card" data-tilt data-reveal="up" data-delay="270">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          </div>
-          <h3>Custom Web Applications &amp; Logic</h3>
-          <p>Tailored full-stack features including table booking systems with dynamic add-on pricing, conditional EMI/installment checkout logic, responsive HTML emails, and PHP/MySQL management apps.</p>
-          <div class="tag-row">
-            <span class="tag">PHP</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Python</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERACTIVE AUTOMATION FLOW -->
-  <section class="block" id="automation">
-    <div class="container">
-      <div class="section-head" data-reveal="up">
-        <div class="eyebrow">Live Architecture Preview</div>
-        <h2 class="section-title">How I connect your website to sales &amp; CRM — automatically.</h2>
-        <p class="section-sub">Click any node below to inspect how leads move from a website form into your CRM and marketing tools in real time.</p>
-      </div>
-
-      <div class="spot-card flow-shell" data-reveal="scale">
-        <div class="flow-grid">
-          <!-- Column 1: Sources -->
-          <div class="flow-col">
-            <button type="button" class="flow-node is-selected" data-node="wp">
-              <span class="step-kicker">01 · Capture</span>
-              <strong>WordPress &amp; Elementor</strong>
-              <small>Lead forms, bookings &amp; quotes</small>
-            </button>
-            <button type="button" class="flow-node" data-node="shopify">
-              <span class="step-kicker">01 · Capture</span>
-              <strong>Shopify Storefront</strong>
-              <small>Liquid forms &amp; customer events</small>
-            </button>
-          </div>
-
-          <!-- Connector 1 -->
-          <svg class="flow-connector" viewBox="0 0 120 110" preserveAspectRatio="none" aria-hidden="true">
-            <defs>
-              <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#22d3ee" />
-                <stop offset="50%" stop-color="#34d399" />
-                <stop offset="100%" stop-color="#818cf8" />
-              </linearGradient>
-            </defs>
-            <path class="flow-path-base" d="M 0 26 C 55 26, 65 55, 120 55" />
-            <path class="flow-path-base" d="M 0 84 C 55 84, 65 55, 120 55" />
-            <path class="flow-path-pulse" d="M 0 26 C 55 26, 65 55, 120 55" />
-            <path class="flow-path-pulse delay-1" d="M 0 84 C 55 84, 65 55, 120 55" />
-          </svg>
-
-          <!-- Column 2: Hub -->
-          <div class="flow-col">
-            <button type="button" class="flow-node" data-node="hub">
-              <span class="step-kicker">02 · Orchestrate</span>
-              <strong>Pabbly · Make · Zapier</strong>
-              <small>Field mapping, phone rules &amp; APIs</small>
-            </button>
-            <button type="button" class="flow-node" data-node="email">
-              <span class="step-kicker">02 · Follow-Up</span>
-              <strong>Mailchimp &amp; SendX</strong>
-              <small>HTML emails &amp; campaign sync</small>
-            </button>
-          </div>
-
-          <!-- Connector 2 -->
-          <svg class="flow-connector" viewBox="0 0 120 110" preserveAspectRatio="none" aria-hidden="true">
-            <path class="flow-path-base" d="M 0 55 C 55 55, 65 26, 120 26" />
-            <path class="flow-path-base" d="M 0 55 C 55 55, 65 84, 120 84" />
-            <path class="flow-path-pulse delay-1" d="M 0 55 C 55 55, 65 26, 120 26" />
-            <path class="flow-path-pulse delay-2" d="M 0 55 C 55 55, 65 84, 120 84" />
-          </svg>
-
-          <!-- Column 3: Destinations -->
-          <div class="flow-col">
-            <button type="button" class="flow-node" data-node="zoho">
-              <span class="step-kicker">03 · Sync CRM</span>
-              <strong>Zoho CRM</strong>
-              <small>Auto lead routing &amp; owner sync</small>
-            </button>
-            <button type="button" class="flow-node" data-node="ghl">
-              <span class="step-kicker">03 · Pipelines</span>
-              <strong>GHL · Monday · Sheets</strong>
-              <small>Live sales boards &amp; tracking</small>
-            </button>
-          </div>
-        </div>
-
-        <div class="flow-detail" role="status" aria-live="polite">
+  <!-- Hero -->
+  <main>
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
           <div>
-            <div class="flow-detail-title" id="flowDetailTitle">WordPress &amp; Elementor Forms</div>
-            <div class="flow-detail-text" id="flowDetailText">Captures inquiries, quote requests, and booking leads directly with validation, clean UTM/source parameters, and webhook triggers.</div>
+            <div class="hero-meta">
+              <span class="status-indicator"><i></i>Available for work</span>
+              <span>Vadodara, India</span>
+            </div>
+
+            <h1 class="hero-headline">
+              Building fast,<br />
+              <em>custom</em> web apps<br />
+              &amp; digital products.
+            </h1>
+
+            <p class="hero-lead">
+              I'm <strong>Mistry Jay Maheshkumar</strong> — a Full-Stack Web &amp; Software Developer with 2.5+ years of production experience crafting scalable websites, custom e-commerce platforms, API integrations, and backend business automation.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#work" class="btn btn-dark">Selected Work &darr;</a>
+              <a href="resume/Jay_Mistry_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">Download Resume</a>
+              <a href="#contact" class="text-link">Get in touch</a>
+            </div>
           </div>
-          <span class="tag">API-Synced Pipeline</span>
+
+          <div class="stage-3d" aria-label="Interactive 3D geometric sculpture">
+            <div class="stage-toggle" role="group" aria-label="3D shape toggle">
+              <button type="button" class="is-active" data-shape="knot">Form</button>
+              <button type="button" data-shape="cube">Lattice</button>
+            </div>
+            <canvas id="scene3d"></canvas>
+            <div class="stage-caption">
+              <span>Interactive 3D</span>
+              <span>Drag to rotate</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-strip">
+          <div class="strip-item">
+            <span class="strip-num">2.5+ yrs</span>
+            <span class="strip-label">Full-Time Engineering</span>
+          </div>
+          <div class="strip-item">
+            <span class="strip-num">3+ yrs</span>
+            <span class="strip-label">Total Web Experience</span>
+          </div>
+          <div class="strip-item">
+            <span class="strip-num">MCA</span>
+            <span class="strip-label">Full-Stack Specialization</span>
+          </div>
+          <div class="strip-item">
+            <span class="strip-num">India / Remote</span>
+            <span class="strip-label">On-Site &middot; Hybrid &middot; Remote</span>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FEATURED PROJECTS -->
-  <section class="block" id="projects">
-    <div class="container">
-      <div class="section-head" data-reveal="up">
-        <div class="eyebrow">Selected Work</div>
-        <h2 class="section-title">Projects &amp; production systems I've built.</h2>
-        <p class="section-sub">Filter by category and click any card for architecture details, stack breakdown, and live links.</p>
-      </div>
+    <!-- 01 / Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-grid-head reveal">
+          <div class="section-index">01 / Selected Work</div>
+          <div>
+            <h2 class="section-heading">Practical systems built for <em>real</em> users &amp; teams.</h2>
+            <p class="section-note">Production builds spanning full-stack web applications, custom commerce engines, storefront architecture, and backend integrations. Click any row for technical details.</p>
+          </div>
+        </div>
 
-      <div class="filter-bar" data-reveal="up">
-        <button class="filter-btn is-active" data-filter="all">All Projects</button>
-        <button class="filter-btn" data-filter="crm">CRM &amp; Automation</button>
-        <button class="filter-btn" data-filter="ecom">E-Commerce</button>
-        <button class="filter-btn" data-filter="app">Web Apps</button>
-      </div>
+        <div class="filter-tabs reveal">
+          <button type="button" class="filter-tab is-active" data-filter="all">All (5)</button>
+          <button type="button" class="filter-tab" data-filter="app">Web Apps</button>
+          <button type="button" class="filter-tab" data-filter="ecom">E-Commerce</button>
+          <button type="button" class="filter-tab" data-filter="backend">APIs &amp; Backend</button>
+        </div>
 
-      <div class="projects-grid">
-        <article class="spot-card project-card" data-tilt data-category="crm" data-project="crm" data-reveal="up" data-delay="0">
-          <div class="project-visual pv-cyan">
-            <div class="idx"><span>01 / AUTOMATION</span><span>LIVE</span></div>
-            <div class="mini-bars">
-              <span style="height:40%"></span><span style="height:70%"></span><span style="height:55%"></span><span style="height:95%"></span><span style="height:82%"></span><span style="height:100%"></span>
+        <div class="work-list">
+          <article class="work-row reveal" data-category="app backend" data-project="dispense">
+            <span class="work-idx">01</span>
+            <div>
+              <h3 class="work-title">Dispensial Deal &mdash; Parcel Platform</h3>
+              <p class="work-summary">Full-stack delivery management app with customer/driver auth, route search, parcel booking, and admin dashboard.</p>
             </div>
-          </div>
-          <h3>Multi-Site CRM &amp; Lead Automation Pipeline</h3>
-          <p>Automated WordPress &amp; Shopify lead capture connected to Zoho CRM, GoHighLevel, Monday.com, and Google Sheets with API sync and routing rules.</p>
-          <div class="project-footer">
-            <span>Zoho · GHL · Make</span>
-            <span>Details &rarr;</span>
-          </div>
-        </article>
-
-        <article class="spot-card project-card" data-tilt data-category="app ecom" data-project="booking" data-reveal="up" data-delay="80">
-          <div class="project-visual pv-mint">
-            <div class="idx"><span>02 / WEB APP</span><span>WORDPRESS</span></div>
-            <div class="mini-bars">
-              <span style="height:52%"></span><span style="height:85%"></span><span style="height:64%"></span><span style="height:74%"></span><span style="height:92%"></span><span style="height:68%"></span>
-            </div>
-          </div>
-          <h3>Restaurant Booking &amp; Dynamic Pricing</h3>
-          <p>Custom WordPress table booking system featuring beverage add-ons, real-time dynamic pricing logic, and responsive checkout flows.</p>
-          <div class="project-footer">
-            <span>WordPress · PHP · JS</span>
-            <span>Details &rarr;</span>
-          </div>
-        </article>
-
-        <article class="spot-card project-card" data-tilt data-category="ecom" data-project="emi" data-reveal="up" data-delay="160">
-          <div class="project-visual pv-indigo">
-            <div class="idx"><span>03 / E-COMMERCE</span><span>WOOCOMMERCE</span></div>
-            <div class="mini-bars">
-              <span style="height:60%"></span><span style="height:48%"></span><span style="height:86%"></span><span style="height:98%"></span><span style="height:72%"></span><span style="height:88%"></span>
-            </div>
-          </div>
-          <h3>Conditional EMI &amp; Installment Checkout</h3>
-          <p>Custom WooCommerce installment payment logic driven by conditional pricing rules, payment gateways, and admin customization.</p>
-          <div class="project-footer">
-            <span>WooCommerce · Logic</span>
-            <span>Details &rarr;</span>
-          </div>
-        </article>
-
-        <article class="spot-card project-card" data-tilt data-category="ecom" data-project="shopify" data-reveal="up" data-delay="0">
-          <div class="project-visual pv-sky">
-            <div class="idx"><span>04 / STOREFRONT</span><span>LIQUID</span></div>
-            <div class="mini-bars">
-              <span style="height:76%"></span><span style="height:58%"></span><span style="height:94%"></span><span style="height:66%"></span><span style="height:85%"></span><span style="height:100%"></span>
-            </div>
-          </div>
-          <h3>Custom Shopify Liquid Storefronts</h3>
-          <p>Responsive Shopify themes built from Figma with Liquid, dynamic product features, speed optimization, and SEO-ready markup.</p>
-          <div class="project-footer">
-            <span>Shopify · Liquid</span>
-            <span>Details &rarr;</span>
-          </div>
-        </article>
-
-        <article class="spot-card project-card" data-tilt data-category="app" data-project="dispense" data-reveal="up" data-delay="80">
-          <div class="project-visual pv-amber">
-            <div class="idx"><span>05 / FULL-STACK</span><span>GITHUB</span></div>
-            <div class="mini-bars">
-              <span style="height:46%"></span><span style="height:72%"></span><span style="height:90%"></span><span style="height:62%"></span><span style="height:80%"></span><span style="height:95%"></span>
-            </div>
-          </div>
-          <h3>Dispensial Deal — Parcel Management</h3>
-          <p>Full-stack PHP &amp; MySQL parcel delivery system connecting customers and drivers with route search, booking, and admin dashboard.</p>
-          <div class="project-footer">
-            <span>PHP · MySQL · Repo</span>
-            <span>Details &rarr;</span>
-          </div>
-        </article>
-
-        <article class="spot-card project-card" data-tilt data-category="crm ecom" data-project="marketing" data-reveal="up" data-delay="160">
-          <div class="project-visual pv-rose">
-            <div class="idx"><span>06 / CAMPAIGNS</span><span>EMAIL</span></div>
-            <div class="mini-bars">
-              <span style="height:56%"></span><span style="height:82%"></span><span style="height:74%"></span><span style="height:92%"></span><span style="height:60%"></span><span style="height:84%"></span>
-            </div>
-          </div>
-          <h3>Marketing Automation &amp; HTML Emails</h3>
-          <p>Responsive email templates and automated subscriber/campaign integrations built with Mailchimp, SendX, WordPress, and Shopify.</p>
-          <div class="project-footer">
-            <span>Mailchimp · SendX</span>
-            <span>Details &rarr;</span>
-          </div>
-        </article>
-      </div>
-
-      <div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px;" data-reveal="up">
-        <a href="https://docs.google.com/document/d/1o8GfMD9mc2aZ8fdUj2YWibUsKPA7UkrFSsMXaIl-q_Y/edit?tab=t.0" target="_blank" rel="noopener" class="btn btn-ghost">
-          <span>Open Full Portfolio Document</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-        </a>
-        <a href="https://github.com/jay1661?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost">
-          <span>Browse GitHub Repos</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- JOURNEY: EXPERIENCE & EDUCATION -->
-  <section class="block" id="journey">
-    <div class="container">
-      <div class="section-head" data-reveal="up">
-        <div class="eyebrow">Journey</div>
-        <h2 class="section-title">Experience &amp; Education</h2>
-        <p class="section-sub">Scroll down to trace my hands-on growth from computer applications to production web, e-commerce, and CRM automation systems.</p>
-      </div>
-
-      <div class="timeline-wrap" id="timelineWrap">
-        <div class="timeline-track"><div class="timeline-progress" id="timelineProgress"></div></div>
-
-        <article class="spot-card timeline-item" data-reveal="left">
-          <span class="timeline-dot"></span>
-          <div class="timeline-top">
-            <h3>Website Developer (Jr. Developer)</h3>
-            <span class="timeline-date">07/2024 &ndash; Present</span>
-          </div>
-          <div class="timeline-org">Genix Technology &middot; Full-Time &middot; Vadodara, Gujarat</div>
-          <ul class="timeline-list">
-            <li>Developed custom <strong>Shopify themes using Liquid</strong> and built <strong>WordPress / WooCommerce</strong> e-commerce sites with payment gateways, product filtering, and admin customization.</li>
-            <li>Built custom business logic including a <strong>restaurant table booking system</strong> with beverage add-ons and dynamic pricing, plus conditional <strong>EMI / installment payment options</strong>.</li>
-            <li>Integrated <strong>Zoho CRM</strong> across multiple client sites with automated lead routing, field mapping, phone formatting rules, and API-based sync.</li>
-            <li>Connected WordPress &amp; Shopify forms to <strong>Zoho CRM, GoHighLevel, Monday.com &amp; Google Sheets</strong> using <strong>Pabbly, Make &amp; Zapier</strong>, plus HTML email templates for <strong>Mailchimp &amp; SendX</strong>.</li>
-          </ul>
-        </article>
-
-        <article class="spot-card timeline-item" data-reveal="left" data-delay="70">
-          <span class="timeline-dot"></span>
-          <div class="timeline-top">
-            <h3>Website Developer</h3>
-            <span class="timeline-date">2023 &ndash; 06/2024</span>
-          </div>
-          <div class="timeline-org">Genix Technology &middot; Internship &middot; Vadodara, Gujarat</div>
-          <ul class="timeline-list">
-            <li>Developed and maintained dynamic websites and high-converting landing pages with <strong>HTML5, CSS3, JavaScript, WordPress &amp; Elementor</strong>.</li>
-            <li>Translated client design concepts into responsive, SEO-ready, cross-browser web solutions that improved user experience and delivery speed.</li>
-          </ul>
-        </article>
-
-        <article class="spot-card timeline-item" data-reveal="left" data-delay="140">
-          <span class="timeline-dot edu"></span>
-          <div class="timeline-top">
-            <h3>Master of Computer Applications (MCA)</h3>
-            <span class="timeline-date">2022 &ndash; 2024</span>
-          </div>
-          <div class="timeline-org">Parul University &middot; Vadodara, Gujarat</div>
-          <p style="color: var(--text-muted); font-size: 0.93rem;">Specialization in Full Stack Web Development — building foundations in databases, algorithms, PHP, Python, and scalable web engineering.</p>
-        </article>
-
-        <article class="spot-card timeline-item" data-reveal="left" data-delay="210">
-          <span class="timeline-dot edu"></span>
-          <div class="timeline-top">
-            <h3>Bachelor of Computer Applications (BCA)</h3>
-            <span class="timeline-date">2019 &ndash; 2022</span>
-          </div>
-          <div class="timeline-org">C. U. Shah College, Gujarat University &middot; Ahmedabad, Gujarat</div>
-          <p style="color: var(--text-muted); font-size: 0.93rem;">Core degree in computer programming, relational databases, and web technologies.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- CERTIFICATIONS -->
-  <section class="block" id="certifications" style="padding-top: 40px;">
-    <div class="container">
-      <div class="section-head" data-reveal="up">
-        <div class="eyebrow">Credentials</div>
-        <h2 class="section-title">Certifications &amp; Training</h2>
-      </div>
-
-      <div class="certs-grid">
-        <article class="spot-card cert-card" data-reveal="up" data-delay="0">
-          <span class="cert-issuer">Udemy &middot; May 2023</span>
-          <h3>Complete CSS &amp; JavaScript Course</h3>
-          <span class="cert-meta">ID: UC-48c8027c-8658-4625-a9f8-953daa7af1ec</span>
-        </article>
-        <article class="spot-card cert-card" data-reveal="up" data-delay="70">
-          <span class="cert-issuer">Great Learning &middot; May 2023</span>
-          <h3>Basic CSS Course</h3>
-          <span class="cert-meta">ID: UTRDFUHP</span>
-          <a href="https://olympus1.mygreatlearning.com/course_certificate/UTRDFUHP" target="_blank" rel="noopener" class="cert-link">Verify Credential &rarr;</a>
-        </article>
-        <article class="spot-card cert-card" data-reveal="up" data-delay="140">
-          <span class="cert-issuer">Genix Technology</span>
-          <h3>Internship Completion Certificate</h3>
-          <span class="cert-meta">WordPress, Elementor &amp; Responsive Web Development</span>
-        </article>
-        <article class="spot-card cert-card" data-reveal="up" data-delay="0">
-          <span class="cert-issuer">Technical Training</span>
-          <h3>RDBMS PostgreSQL Training</h3>
-          <span class="cert-meta">Relational modeling, SQL queries &amp; schema design</span>
-        </article>
-        <article class="spot-card cert-card" data-reveal="up" data-delay="70">
-          <span class="cert-issuer">Technical Training</span>
-          <h3>PHP &amp; MySQL Training</h3>
-          <span class="cert-meta">Server-side scripting &amp; database-backed web apps</span>
-        </article>
-        <article class="spot-card cert-card" data-reveal="up" data-delay="140">
-          <span class="cert-issuer">Languages Spoken</span>
-          <h3>English &middot; Hindi &middot; Gujarati</h3>
-          <span class="cert-meta">Comfortable collaborating with local &amp; global teams</span>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="block" id="contact">
-    <div class="container">
-      <div class="section-head" data-reveal="up">
-        <div class="eyebrow">Let's Connect</div>
-        <h2 class="section-title">Ready to build something fast &amp; automated?</h2>
-        <p class="section-sub">Hiring for a Web / CRM / Automation Developer or need a website, Shopify store, or lead automation system? Reach out anytime.</p>
-      </div>
-
-      <div class="contact-grid">
-        <div class="spot-card contact-panel" data-reveal="left">
-          <div class="contact-row">
-            <div class="contact-row-left">
-              <div class="contact-ico">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <div class="work-stack">PHP &middot; MySQL<br />JavaScript &middot; Bootstrap</div>
+            <div class="iso-preview" aria-hidden="true">
+              <div class="iso-stack">
+                <div class="iso-layer l1"></div>
+                <div class="iso-layer l2"></div>
+                <div class="iso-layer l3">APP</div>
               </div>
+            </div>
+            <span class="work-arrow" aria-hidden="true">&rarr;</span>
+          </article>
+
+          <article class="work-row reveal" data-category="app ecom" data-project="booking">
+            <span class="work-idx">02</span>
+            <div>
+              <h3 class="work-title">Restaurant Reservation &amp; Pricing Engine</h3>
+              <p class="work-summary">Custom table booking application featuring beverage add-ons and live, condition-driven pricing calculations.</p>
+            </div>
+            <div class="work-stack">WordPress &middot; PHP<br />JavaScript &middot; Custom Logic</div>
+            <div class="iso-preview" aria-hidden="true">
+              <div class="iso-stack">
+                <div class="iso-layer l1"></div>
+                <div class="iso-layer l2"></div>
+                <div class="iso-layer l3">ENGINE</div>
+              </div>
+            </div>
+            <span class="work-arrow" aria-hidden="true">&rarr;</span>
+          </article>
+
+          <article class="work-row reveal" data-category="ecom backend" data-project="emi">
+            <span class="work-idx">03</span>
+            <div>
+              <h3 class="work-title">Conditional EMI Checkout Engine</h3>
+              <p class="work-summary">Custom installment payment rules, product filtering, and tailored WooCommerce admin and gateway flows.</p>
+            </div>
+            <div class="work-stack">WooCommerce &middot; PHP<br />Payment Gateways</div>
+            <div class="iso-preview" aria-hidden="true">
+              <div class="iso-stack">
+                <div class="iso-layer l1"></div>
+                <div class="iso-layer l2"></div>
+                <div class="iso-layer l3">CHECKOUT</div>
+              </div>
+            </div>
+            <span class="work-arrow" aria-hidden="true">&rarr;</span>
+          </article>
+
+          <article class="work-row reveal" data-category="ecom" data-project="shopify">
+            <span class="work-idx">04</span>
+            <div>
+              <h3 class="work-title">Custom Shopify Storefront Architecture</h3>
+              <p class="work-summary">Figma-to-code Shopify themes in Liquid engineered for responsive clarity, speed optimization, and SEO structure.</p>
+            </div>
+            <div class="work-stack">Shopify &middot; Liquid<br />HTML5 &middot; CSS3 &middot; JS</div>
+            <div class="iso-preview" aria-hidden="true">
+              <div class="iso-stack">
+                <div class="iso-layer l1"></div>
+                <div class="iso-layer l2"></div>
+                <div class="iso-layer l3">LIQUID</div>
+              </div>
+            </div>
+            <span class="work-arrow" aria-hidden="true">&rarr;</span>
+          </article>
+
+          <article class="work-row reveal" data-category="backend" data-project="middleware">
+            <span class="work-idx">05</span>
+            <div>
+              <h3 class="work-title">API Lead Routing &amp; Sync Middleware</h3>
+              <p class="work-summary">Automated backend integration layer handling webhooks, field mapping, phone rules, and real-time CRM syncing.</p>
+            </div>
+            <div class="work-stack">REST APIs &middot; Webhooks<br />CRM &amp; Workflow Sync</div>
+            <div class="iso-preview" aria-hidden="true">
+              <div class="iso-stack">
+                <div class="iso-layer l1"></div>
+                <div class="iso-layer l2"></div>
+                <div class="iso-layer l3">API</div>
+              </div>
+            </div>
+            <span class="work-arrow" aria-hidden="true">&rarr;</span>
+          </article>
+        </div>
+
+        <div class="work-more-links reveal">
+          <a href="https://github.com/jay1661?tab=repositories" target="_blank" rel="noopener" class="text-link">Browse GitHub Repositories &nearr;</a>
+          <a href="https://docs.google.com/document/d/1o8GfMD9mc2aZ8fdUj2YWibUsKPA7UkrFSsMXaIl-q_Y/edit?tab=t.0" target="_blank" rel="noopener" class="text-link">Open Full Portfolio Document &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-grid-head reveal">
+          <div class="section-index">02 / About</div>
+          <h2 class="section-heading">Engineering first. <em>Clean execution</em> over hype.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="portrait-card reveal">
+            <div class="portrait-box" id="portraitBox">
+              <div class="portrait-crop">
+                <img src="imgs/profile.jpeg" alt="Mistry Jay Maheshkumar" />
+              </div>
+              <div class="portrait-meta">
+                <span>Jay Mistry</span>
+                <span>22.3072&deg; N, 73.1812&deg; E</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <p>
+              I'm a <strong>Full-Stack Web &amp; Software Developer</strong> based in Vadodara, Gujarat. I specialize in turning designs and business requirements into fast, maintainable web applications, custom e-commerce storefronts, and reliable backend systems.
+            </p>
+            <p>
+              At <strong>Genix Technology</strong>, I work end-to-end across frontend implementation, custom PHP &amp; WordPress/Shopify engineering, database design, performance optimization, and API integrations that connect websites directly to real sales and operations workflows.
+            </p>
+            <p>
+              I care about software that loads fast, scales cleanly, reads well in code, and solves a genuine business problem—without unnecessary complexity.
+            </p>
+
+            <div class="facts-grid">
+              <div class="fact">
+                <small>Current Role</small>
+                <span>Website Developer, Genix Technology</span>
+              </div>
+              <div class="fact">
+                <small>Education</small>
+                <span>MCA (Parul Univ.) &middot; BCA (Gujarat Univ.)</span>
+              </div>
+              <div class="fact">
+                <small>Languages</small>
+                <span>English, Hindi, Gujarati</span>
+              </div>
+              <div class="fact">
+                <small>Open To</small>
+                <span>Full-Time Roles &amp; Freelance Builds</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Engineering Stack -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-grid-head reveal">
+          <div class="section-index">03 / Capabilities</div>
+          <div>
+            <h2 class="section-heading">Core engineering <em>stack</em>.</h2>
+            <p class="section-note">Focused on dependable web fundamentals, clean backend architecture, and practical integrations.</p>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-col">
+            <div class="stack-col-num">01</div>
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5 &amp; Semantic Markup</li>
+              <li>CSS3, Flexbox &amp; Grid</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Bootstrap</li>
+              <li>Responsive Architecture</li>
+              <li>Figma-to-Code</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <div class="stack-col-num">02</div>
+            <h3>Backend &amp; Data</h3>
+            <ul>
+              <li>PHP</li>
+              <li>Python</li>
+              <li>MySQL &amp; Relational DBs</li>
+              <li>REST API Integrations</li>
+              <li>Webhooks &amp; Custom Logic</li>
+              <li>Git Version Control</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <div class="stack-col-num">03</div>
+            <h3>Web &amp; Commerce</h3>
+            <ul>
+              <li>Custom Web Applications</li>
+              <li>WordPress Engineering</li>
+              <li>WooCommerce</li>
+              <li>Shopify (Liquid)</li>
+              <li>Elementor &amp; Custom Themes</li>
+              <li>Payment Gateways</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <div class="stack-col-num">04</div>
+            <h3>Quality &amp; Ops</h3>
+            <ul>
+              <li>Performance Optimization</li>
+              <li>Technical SEO</li>
+              <li>Cross-Browser QA</li>
+              <li>HTML Email Engineering</li>
+              <li>Workflow Automation</li>
+              <li>CRM &amp; API Sync</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="stack-footnote reveal">
+          Integration experience includes Zoho CRM, GoHighLevel, Monday.com, Google Sheets, Mailchimp, SendX, Make, Zapier, and Pabbly where client workflows require third-party connectivity.
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 / Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-grid-head reveal">
+          <div class="section-index">04 / History</div>
+          <h2 class="section-heading">Experience &amp; <em>education</em>.</h2>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-row reveal">
+            <div class="ledger-date">07/2024 &ndash; Present<strong>Full-Time</strong></div>
+            <div class="ledger-body">
+              <h3>Website Developer (Jr. Developer)</h3>
+              <div class="ledger-org">Genix Technology &mdash; Vadodara, Gujarat</div>
+              <ul>
+                <li>Built custom Shopify Liquid themes and WordPress/WooCommerce platforms with dynamic product features, filtering, payment gateways, and backend customization.</li>
+                <li>Engineered custom business applications including a restaurant booking system with dynamic pricing and conditional EMI/installment checkout logic.</li>
+                <li>Designed API-based synchronization and automated lead routing across client sites, CRMs, and marketing systems to streamline operations.</li>
+                <li>Owned end-to-end delivery from Figma translation to troubleshooting, SEO readiness, and performance optimization.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ledger-row reveal">
+            <div class="ledger-date">2023 &ndash; 06/2024<strong>Internship</strong></div>
+            <div class="ledger-body">
+              <h3>Website Developer</h3>
+              <div class="ledger-org">Genix Technology &mdash; Vadodara, Gujarat</div>
+              <ul>
+                <li>Developed responsive client websites and landing pages using HTML5, CSS3, JavaScript, WordPress, and Elementor.</li>
+                <li>Collaborated directly with clients on layout implementation, content updates, cross-browser compatibility, and SEO fundamentals.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ledger-row reveal">
+            <div class="ledger-date">2022 &ndash; 2024<strong>Postgraduate</strong></div>
+            <div class="ledger-body">
+              <h3>Master of Computer Applications (MCA)</h3>
+              <div class="ledger-org">Parul University &mdash; Vadodara, Gujarat</div>
+              <p>Specialized in Full Stack Web Development with coursework across programming, databases, algorithms, and software project delivery.</p>
+            </div>
+          </div>
+
+          <div class="ledger-row reveal">
+            <div class="ledger-date">2019 &ndash; 2022<strong>Undergraduate</strong></div>
+            <div class="ledger-body">
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <div class="ledger-org">C. U. Shah College, Gujarat University &mdash; Ahmedabad, Gujarat</div>
+              <p>Foundational computer science degree focused on programming languages, relational databases, and web technologies.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 64px;" class="reveal">
+          <div class="section-index" style="margin-bottom: 18px;">05 / Credentials</div>
+          <div class="creds-list">
+            <div class="cred-item">
+              <div>
+                <div class="cred-title">Complete CSS &amp; JavaScript Course</div>
+                <div class="cred-sub">Udemy &middot; May 2023 &middot; UC-48c8027c-8658-4625-a9f8-953daa7af1ec</div>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div>
+                <div class="cred-title">Basic CSS Course</div>
+                <div class="cred-sub">Great Learning &middot; May 2023 &middot; ID: UTRDFUHP</div>
+              </div>
+              <a href="https://olympus1.mygreatlearning.com/course_certificate/UTRDFUHP" target="_blank" rel="noopener" class="cred-verify">Verify &nearr;</a>
+            </div>
+            <div class="cred-item">
+              <div>
+                <div class="cred-title">Internship Completion Certificate</div>
+                <div class="cred-sub">Genix Technology &middot; Web Development</div>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div>
+                <div class="cred-title">RDBMS PostgreSQL Training</div>
+                <div class="cred-sub">Database Design &amp; SQL Queries</div>
+              </div>
+            </div>
+            <div class="cred-item">
+              <div>
+                <div class="cred-title">PHP &amp; MySQL Training</div>
+                <div class="cred-sub">Server-Side Web Development</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-grid-head reveal">
+          <div class="section-index">06 / Contact</div>
+          <div>
+            <h2 class="section-heading">Let's build something <em>solid</em>.</h2>
+            <p class="section-note">Open to full-time developer roles and select client projects — websites, custom web apps, e-commerce engineering, and backend automation.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details reveal">
+            <div class="c-row">
               <div>
                 <small>Email</small>
                 <a href="mailto:mistryjay1661@gmail.com">mistryjay1661@gmail.com</a>
               </div>
+              <button type="button" class="c-copy" data-copy="mistryjay1661@gmail.com">Copy</button>
             </div>
-            <button type="button" class="copy-btn" data-copy="mistryjay1661@gmail.com">Copy</button>
-          </div>
-
-          <div class="contact-row">
-            <div class="contact-row-left">
-              <div class="contact-ico">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
-              </div>
+            <div class="c-row">
               <div>
                 <small>Phone / WhatsApp</small>
                 <a href="tel:+918320132997">+91 83201 32997</a>
               </div>
+              <button type="button" class="c-copy" data-copy="+91 83201 32997">Copy</button>
             </div>
-            <button type="button" class="copy-btn" data-copy="+91 83201 32997">Copy</button>
-          </div>
-
-          <div class="contact-row">
-            <div class="contact-row-left">
-              <div class="contact-ico">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
+            <div class="c-row">
               <div>
                 <small>Location</small>
-                <span>Vadodara, Gujarat, India (On-site · Hybrid · Remote)</span>
+                <span>Vadodara, Gujarat, India</span>
               </div>
             </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px;">
+              <a href="resume/Jay_Mistry_Resume.pdf" target="_blank" rel="noopener" class="btn btn-light">Download Resume PDF</a>
+              <a href="https://www.linkedin.com/in/jay-mistry-7ab14a242/" target="_blank" rel="noopener" class="btn btn-light-outline">LinkedIn &nearr;</a>
+              <a href="https://github.com/jay1661" target="_blank" rel="noopener" class="btn btn-light-outline">GitHub &nearr;</a>
+            </div>
           </div>
 
-          <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 8px;">
-            <a href="resume/Jay_Mistry_Resume.pdf" target="_blank" rel="noopener" class="btn btn-primary magnetic" style="flex: 1;">Download Resume PDF</a>
-            <a href="https://www.linkedin.com/in/jay-mistry-7ab14a242/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
-          </div>
-        </div>
-
-        <div class="spot-card contact-panel" data-reveal="right">
-          <form class="contact-form" id="contactForm">
-            <div class="field">
-              <label for="fName">Your Name</label>
-              <input id="fName" type="text" placeholder="Alex / Hiring Team" required />
+          <form class="inquiry-form reveal" id="inquiryForm">
+            <div class="u-field">
+              <label for="inName">Name</label>
+              <input id="inName" type="text" placeholder="Your name" required />
             </div>
-            <div class="field">
-              <label for="fEmail">Email Address</label>
-              <input id="fEmail" type="email" placeholder="you@company.com" />
+            <div class="u-field">
+              <label for="inEmail">Email</label>
+              <input id="inEmail" type="email" placeholder="you@company.com" />
             </div>
-            <div class="field">
-              <label for="fSubject">Topic</label>
-              <input id="fSubject" type="text" placeholder="Shopify store, Zoho CRM sync, or full-time role" />
+            <div class="u-field">
+              <label for="inTopic">Project or Role</label>
+              <input id="inTopic" type="text" placeholder="Web app, e-commerce build, or full-time role" />
             </div>
-            <div class="field">
-              <label for="fMessage">Message</label>
-              <textarea id="fMessage" rows="3" placeholder="Tell me about your project or opportunity..."></textarea>
+            <div class="u-field">
+              <label for="inMsg">Message</label>
+              <textarea id="inMsg" rows="3" placeholder="Share a quick brief..."></textarea>
             </div>
-            <div class="form-actions">
-              <button type="submit" class="btn btn-primary magnetic">Send via Email</button>
-              <button type="button" class="btn btn-ghost magnetic" id="sendWhatsApp">Send via WhatsApp</button>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px;">
+              <button type="submit" class="btn btn-light">Send Email &rarr;</button>
+              <button type="button" class="btn btn-light-outline" id="waSendBtn">Message on WhatsApp</button>
             </div>
           </form>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Mistry Jay Maheshkumar. All rights reserved.</span>
+      <span>&copy; 2026 Mistry Jay Maheshkumar</span>
       <div class="footer-links">
         <a href="https://github.com/jay1661" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/jay-mistry-7ab14a242/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://www.instagram.com/mistryjay12/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.facebook.com/profile.php?id=100009160592870" target="_blank" rel="noopener">Facebook</a>
-        <a href="#home">Back to top &uarr;</a>
+        <a href="#top">Top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <!-- Project Details Modal -->
-  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-card">
-      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
-      <h3 id="modalTitle"></h3>
-      <p id="modalDesc"></p>
-      <div class="tag-row" id="modalTags" style="margin-bottom: 16px;"></div>
-      <ul class="modal-points" id="modalPoints"></ul>
-      <a href="#" id="modalLink" target="_blank" rel="noopener" class="btn btn-primary">Open Link</a>
+  <!-- Project Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-x" id="mClose" aria-label="Close modal">&times;</button>
+      <div class="modal-kicker" id="mKicker"></div>
+      <h3 id="mTitle"></h3>
+      <p id="mDesc"></p>
+      <div class="modal-tech" id="mTech"></div>
+      <ul class="modal-list" id="mList"></ul>
+      <a href="#" id="mLink" target="_blank" rel="noopener" class="btn btn-dark">Open</a>
     </div>
   </div>
 
-  <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="js/app.js"></script>
