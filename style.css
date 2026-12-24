@@ -296,9 +296,9 @@ img {
 
 .hero-headline {
   font-family: var(--font-serif);
-  font-size: clamp(3.3rem, 6.4vw, 5.9rem);
+  font-size: clamp(3.05rem, 5.9vw, 5.45rem);
   font-weight: 400;
-  line-height: 0.96;
+  line-height: 0.98;
   letter-spacing: -0.025em;
   margin-bottom: 26px;
 }
@@ -306,6 +306,46 @@ img {
 .hero-headline em {
   font-style: italic;
   color: var(--accent);
+}
+
+/* Smooth Editorial Vertical-Mask Headline Slot */
+.headline-slot {
+  position: relative;
+  display: block;
+  height: 1.12em;
+  line-height: 1.1;
+  overflow: hidden;
+  margin-block: 0.02em;
+}
+
+.headline-phrase {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  will-change: transform, opacity;
+  transform: translate3d(0, 108%, 0);
+  opacity: 0;
+  transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.55s ease;
+}
+
+.headline-phrase.is-current {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+.headline-phrase.is-exit {
+  transform: translate3d(0, -108%, 0);
+  opacity: 0;
+}
+
+@media (max-width: 560px) {
+  .hero-headline {
+    font-size: clamp(2.55rem, 11vw, 3.3rem);
+  }
+  .headline-phrase {
+    font-size: 0.92em;
+  }
 }
 
 .hero-lead {
